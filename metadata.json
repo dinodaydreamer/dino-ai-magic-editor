@@ -1,0 +1,5 @@
+{
+  "name": "DINO AI Magic Editor",
+  "description": "A powerful AI image editor powered by Gemini 2.5 Flash Image. Restore photos, change backgrounds, generate ID photos, and more using text prompts and drag-and-drop functionality.",
+  "requestFramePermissions": []
+}
